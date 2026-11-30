@@ -8,77 +8,77 @@ const usuarios = [
     nombre: 'Rodrigo',
     apellidos: 'Alcantara',
     urlImagen: '/media/1.jpeg',
-    fechaNacimiento: '1990-05-15'
+    fechaNacimiento: '2004-05-15'
   },
   {
     id: 2,
     nombre: 'Evis',
     apellidos: 'Amponsah',
     urlImagen: '/media/2.jpeg',
-    fechaNacimiento: '1985-10-30'
+    fechaNacimiento: '2006-10-30'
   },
   {
     id: 3,
     nombre: 'Daniel',
     apellidos: 'Ionut',
     urlImagen: '/media/3.jpeg',
-    fechaNacimiento: '1985-10-30'
+    fechaNacimiento: '2005-12-30'
   },
   {
     id: 4,
     nombre: 'Cristian',
     apellidos: 'Ceamanos',
     urlImagen: '/media/4.jpeg',
-    fechaNacimiento: '1985-10-30'
+    fechaNacimiento: '2004-01-15'
   },
   {
     id: 5,
     nombre: 'Andres',
     apellidos: 'Dimidov',
     urlImagen: '/media/5.jpeg',
-    fechaNacimiento: '1985-10-30'
+    fechaNacimiento: '2002-10-25'
   },
   {
     id: 6,
     nombre: 'Adberrahman',
     apellidos: 'Labiod',
     urlImagen: '/media/6.jpeg',
-    fechaNacimiento: '1985-10-30'
+    fechaNacimiento: '2001-05-12'
   },
   {
     id: 7,
     nombre: 'Gonzalo',
     apellidos: 'Lázaro',
     urlImagen: '/media/7.jpeg',
-    fechaNacimiento: '1985-10-30'
+    fechaNacimiento: '2000-10-01'
   },
   {
     id: 8,
     nombre: 'Noelia',
     apellidos: 'Orleans',
     urlImagen: '/media/8.jpeg',
-    fechaNacimiento: '1985-10-30'
+    fechaNacimiento: '2006-10-08'
   },
   {
     id: 9,
     nombre: 'Sergio',
     apellidos: 'Ruiz-Peinado',
     urlImagen: '/media/9.jpg',
-    fechaNacimiento: '1985-10-30'
+    fechaNacimiento: '2005-08-08'
   },
   {
     id: 10,
     nombre: 'Jorge',
     apellidos: 'Ucendo',
     urlImagen: '/media/10.jpg',
-    fechaNacimiento: '1985-10-30'
+    fechaNacimiento: '2004-10-25'
   },
   {
     id: 11,
     nombre: 'Máximo',
     apellidos: 'Yuste',
     urlImagen: '/media/11.jpeg',
-    fechaNacimiento: '1985-10-30'
+    fechaNacimiento: '2001-04-27'
   }
 ];
 
