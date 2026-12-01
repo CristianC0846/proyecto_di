@@ -1,10 +1,14 @@
 {
   "name": "componentes-usuarios",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Componentes de React para cargar y mostrar usuarios",
   "type": "module",
   "main": "src/index.js",
   "exports": "./src/index.js",
-  "files": ["src"],
-  "peerDependencies": { "react": ">=18" }
+  "files": [
+    "src"
+  ],
+  "peerDependencies": {
+    "react": ">=18"
+  }
 }

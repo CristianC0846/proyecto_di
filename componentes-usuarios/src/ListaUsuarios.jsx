@@ -8,6 +8,7 @@ function ListaUsuarios({ usuarios = [] }) {
           <div>
             <strong>{u.nombre} {u.apellidos}</strong>
             <span>Fecha de nacimiento: {u.fechaNacimiento}</span>
+            <span>Correo Electrónico: {u.correo}</span>
           </div>
         </li>
       ))}

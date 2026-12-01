@@ -8,77 +8,88 @@ const usuarios = [
     nombre: 'Rodrigo',
     apellidos: 'Alcantara',
     urlImagen: '/media/1.jpeg',
-    fechaNacimiento: '2004-05-15'
+    fechaNacimiento: '2004-05-15',
+    correo: 'RodrigoAlcantara@cpilosenlaces.com'
   },
   {
     id: 2,
     nombre: 'Evis',
     apellidos: 'Amponsah',
     urlImagen: '/media/2.jpeg',
-    fechaNacimiento: '2006-10-30'
+    fechaNacimiento: '2006-10-30',
+    correo: 'EvisAmponsah@cpilosenlaces.com'
   },
   {
     id: 3,
     nombre: 'Daniel',
     apellidos: 'Ionut',
     urlImagen: '/media/3.jpeg',
-    fechaNacimiento: '2005-12-30'
+    fechaNacimiento: '2005-12-30',
+    correo: 'DanielIonut@cpilosenlaces.com'
   },
   {
     id: 4,
     nombre: 'Cristian',
     apellidos: 'Ceamanos',
     urlImagen: '/media/4.jpeg',
-    fechaNacimiento: '2004-01-15'
+    fechaNacimiento: '2004-01-15',
+    correo: 'CristianCeamanos@cpilosenlaces.com'
   },
   {
     id: 5,
     nombre: 'Andres',
     apellidos: 'Dimidov',
     urlImagen: '/media/5.jpeg',
-    fechaNacimiento: '2002-10-25'
+    fechaNacimiento: '2002-10-25',
+    correo: 'AndresDimidov@cpilosenlaces.com'
   },
   {
     id: 6,
     nombre: 'Adberrahman',
     apellidos: 'Labiod',
     urlImagen: '/media/6.jpeg',
-    fechaNacimiento: '2001-05-12'
+    fechaNacimiento: '2001-05-12',
+    correo: 'AbderrahmanLabiod@cpilosenlaces.com'
   },
   {
     id: 7,
     nombre: 'Gonzalo',
     apellidos: 'Lázaro',
     urlImagen: '/media/7.jpeg',
-    fechaNacimiento: '2000-10-01'
+    fechaNacimiento: '2000-10-01',
+    correo: 'GonzaloLazaro@cpilosenlaces.com'
   },
   {
     id: 8,
     nombre: 'Noelia',
     apellidos: 'Orleans',
     urlImagen: '/media/8.jpeg',
-    fechaNacimiento: '2006-10-08'
+    fechaNacimiento: '2006-10-08',
+    correo: 'NoeliaOrleans@cpilosenlaces.com'
   },
   {
     id: 9,
     nombre: 'Sergio',
     apellidos: 'Ruiz-Peinado',
     urlImagen: '/media/9.jpg',
-    fechaNacimiento: '2005-08-08'
+    fechaNacimiento: '2005-08-08',
+    correo: 'SergioRuiz-Peinado@cpilosenlaces.com'
   },
   {
     id: 10,
     nombre: 'Jorge',
     apellidos: 'Ucendo',
     urlImagen: '/media/10.jpg',
-    fechaNacimiento: '2004-10-25'
+    fechaNacimiento: '2004-10-25',
+    correo: 'JorgeUcendo@cpilosenlaces.com'
   },
   {
     id: 11,
     nombre: 'Máximo',
     apellidos: 'Yuste',
     urlImagen: '/media/11.jpeg',
-    fechaNacimiento: '2001-04-27'
+    fechaNacimiento: '2001-04-27',
+    correo: 'MaximoJuste@cpilosenlaces.com'
   }
 ];
 
